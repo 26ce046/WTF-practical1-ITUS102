@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Practical 1: Semantic HTML5 Webpage – GreenLeaf Organics Pvt. Ltd. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Front-End Web Developer – GreenLeaf Organics">
+  <meta name="description" content="Official homepage of GreenLeaf Organics Pvt. Ltd. – certified organic food products, services and contact information.">
+  <meta name="keywords" content="organic, food, GreenLeaf, homepage, HTML5, semantic">
+  <title>GreenLeaf Organics Pvt. Ltd. | Pure Organic Food</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#127793;</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="logo">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232e7d32'/%3E%3Cpath d='M32 48c0-14 6-26 18-30-2 16-8 26-18 30zM32 48C32 34 26 22 14 18c2 16 8 26 18 30z' fill='%23a5d6a7'/%3E%3C/svg%3E" alt="GreenLeaf Organics company logo" width="56" height="56">
+      <span>GreenLeaf <em>Organics</em></span>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============ HERO / FEATURED BANNER ============ -->
+  <section id="featured" class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">Pure. Natural. Organic.</h1>
+    <p>Farm-fresh organic groceries delivered from certified fields to your kitchen &mdash; 100% chemical free, 100% honest.</p>
+    <p class="cta"><a class="btn" href="#products">Explore Products</a> <a class="btn btn-outline" href="#contact">Get in Touch</a></p>
+  </section>
+
+  <!-- ============ MAIN ============ -->
+  <main class="layout">
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About the Company</h2>
+      <p>GreenLeaf Organics Pvt. Ltd. is a newly established company specializing in
+         <strong>organic food products</strong>. Our mission is to make chemical-free,
+         sustainably grown food accessible to every household while supporting local
+         farmers through fair-trade practices.</p>
+      <p>We follow strict quality checks at every stage &mdash; from seed selection and
+         soil testing to packaging and cold-chain delivery.</p>
+
+      <h3>Why choose us?</h3>
+      <ul>
+        <li>Certified organic farming (India Organic / FSSAI compliant)</li>
+        <li>Direct farm-to-table supply chain</li>
+        <li>Eco-friendly, biodegradable packaging</li>
+        <li>Lab-tested purity on every batch</li>
+      </ul>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" aria-labelledby="products-title">
+      <h2 id="products-title">Our Products</h2>
+      <table>
+        <caption>Product range with indicative prices</caption>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Category</th>
+            <th scope="col">Pack Size</th>
+            <th scope="col">Price (&#8377;)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Basmati Rice</td><td>Grains</td><td>5 kg</td><td>720</td></tr>
+          <tr><td>Raw Forest Honey</td><td>Sweeteners</td><td>500 g</td><td>340</td></tr>
+          <tr><td>Multi-Grain Atta</td><td>Flour</td><td>2 kg</td><td>180</td></tr>
+          <tr><td>Cold-Pressed Groundnut Oil</td><td>Oils</td><td>1 L</td><td>450</td></tr>
+          <tr><td>Mixed Dry Fruits</td><td>Snacks</td><td>750 g</td><td>890</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Services</h2>
+      <article>
+        <h3>Home Delivery</h3>
+        <p>Free doorstep delivery on orders above &#8377;999 within city limits, with real-time order tracking.</p>
+      </article>
+      <article>
+        <h3>Subscription Boxes</h3>
+        <p>Weekly and monthly organic baskets curated by our nutritionists, cancel anytime.</p>
+      </article>
+      <article>
+        <h3>Farmer Partnership</h3>
+        <p>We onboard and train local farmers in organic practices and purchase produce at fair prices.</p>
+      </article>
+    </section>
+
+    <!-- FEATURED ARTICLE -->
+    <article class="highlight" aria-labelledby="highlight-title">
+      <h2 id="highlight-title">Featured Offering</h2>
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300'%3E%3Crect width='600' height='300' fill='%23e8f5e9'/%3E%3Ccircle cx='120' cy='220' r='70' fill='%2381c784'/%3E%3Ccircle cx='500' cy='70' r='90' fill='%23a5d6a7'/%3E%3Ctext x='300' y='130' font-size='46' text-anchor='middle' fill='%232e7d32' font-family='Georgia' font-weight='bold'%3EFarm Fresh%3C/text%3E%3Ctext x='300' y='185' font-size='26' text-anchor='middle' fill='%23558b2f' font-family='Georgia'%3EHarvest Basket 2026%3C/text%3E%3C/svg%3E" alt="Farm Fresh Harvest Basket promotional banner" width="600" height="300">
+      <p>Order the <em>Harvest Basket 2026</em> this month and get
+         <strong>20% off</strong> plus a free jar of forest honey!</p>
+    </article>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact Information</h2>
+
+      <address>
+        <p><strong>Head Office:</strong> 12, Organic Park, Ahmedabad, Gujarat 380015</p>
+        <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+        <p><strong>Email:</strong> <a href="mailto:hello@greenleaforganics.in">hello@greenleaforganics.in</a></p>
+      </address>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Send us a query</legend>
+          <p>
+            <label for="cname">Your Name</label>
+            <input type="text" id="cname" name="name" placeholder="Enter full name" required>
+          </p>
+          <p>
+            <label for="cmail">Email</label>
+            <input type="email" id="cmail" name="email" placeholder="you@example.com" required>
+          </p>
+          <p>
+            <label for="cmsg">Message</label>
+            <textarea id="cmsg" name="message" rows="4" placeholder="How can we help?" required></textarea>
+          </p>
+          <button type="submit">Submit</button>
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ ASIDE ============ -->
+  <aside aria-label="Announcements">
+    <h2>Announcements</h2>
+    <ul>
+      <li><strong>New:</strong> Organic jaggery now in stock!</li>
+      <li>Delivery slots for this weekend are filling fast.</li>
+      <li>Follow us on social media for festival offers.</li>
+    </ul>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#products">Price List</a></li>
+      <li><a href="#contact">Support</a></li>
+    </ul>
+  </aside>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <p>&copy; 2026 GreenLeaf Organics Pvt. Ltd. All rights reserved.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <p class="small">Designed with semantic HTML5 &bull; Validated with the W3C HTML Validator</p>
+  </footer>
+
+</body>
+</html>
